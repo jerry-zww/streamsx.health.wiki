@@ -10,8 +10,9 @@ Do the force push to overwrite your wiki with the original git push -f fork mast
 Great. Now you have forked a repo and its wiki.
 
 Bellow is how I did it:
-1、Fork the github repo in github site: https://github.com/org-a/project-x.git
-2、Clone the github repo of original wiki: git clone https://github.com/org-a/project-x.wiki.git
-3、cd project-x.wiki
-4、git push -f fork master
-5、enter your username and access token then wait it done
+
+1. Fork the github repo in github site: https://github.com/org-a/project-x.git
+2. Clone the github repo of original wiki: git clone https://github.com/org-a/project-x.wiki.git
+3. cd project-x.wiki
+4. git push -f fork master
+1. 5、enter your username and access token then wait it done
