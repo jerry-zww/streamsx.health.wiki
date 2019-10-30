@@ -14,5 +14,6 @@ Bellow is how I did it:
 1. Fork the github repo in github site: https://github.com/org-a/project-x.git
 2. Clone the github repo of original wiki: git clone https://github.com/org-a/project-x.wiki.git
 3. cd project-x.wiki
-4. git push -f fork master
-1. 5、enter your username and access token then wait it done
+4. git remote add fork https://github.com/org-b/project-x.wiki.git
+5. git push -f fork master
+6. enter your username and access token then wait it done
